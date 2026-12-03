@@ -1,0 +1,15 @@
+{
+  "name": "Fire Study Quest",
+  "short_name": "Fire Quest",
+  "description": "Hrishi's TBE, BS 9991 and BS 9999 study quest",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
